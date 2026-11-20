@@ -34,7 +34,7 @@ const events = {
       content: "../templates/fash216/Class04_Content.html",
       icon: "../icons/iconClass.svg"
 	}],
-	"2027-01-18":[{
+	"2027-01-20":[{
 		type: "class",
       title: "../templates/fash216/Title_05.html",
       content: "../templates/fash216/Class05_Content.html",
@@ -45,7 +45,7 @@ const events = {
     tooltip: "B5 and Trousers Due",
     icon: "../icons/iconGrade.svg"
 },],
-	"2027-01-20":[{
+	"2027-01-22":[{
 		type: "class",
       title: "../templates/fash216/Title_06.html",
       content: "../templates/fash216/Class06_Content.html",
