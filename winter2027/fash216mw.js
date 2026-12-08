@@ -56,12 +56,7 @@ const events = {
       title: "../templates/fash216/Title_07.html",
       content: "../templates/fash216/Class07_Content.html",
       icon: "../icons/iconClass.svg"
-	},
-	{
-    type: "grade",
-    tooltip: "Sample Book One Due",
-    icon: "../icons/iconGrade.svg"
-}],
+	}],
 	"2027-01-27":[{
 		type: "class",
       title: "../templates/fash216/Title_08.html",
@@ -78,7 +73,12 @@ const events = {
       title: "../templates/fash216/Title_09.html",
       content: "../templates/fash216/Class09_Content.html",
       icon: "../icons/iconClass.svg"
-	}],
+	},
+	{
+    type: "grade",
+    tooltip: "Sample Book One Due",
+    icon: "../icons/iconGrade.svg"
+},],
 	"2027-02-03":[{
 		type: "class",
       title: "../templates/fash216/Title_10.html",
@@ -90,12 +90,7 @@ const events = {
       title: "../templates/fash216/Title_11.html",
       content: "../templates/fash216/Class11_Content.html",
       icon: "../icons/iconClass.svg"
-	},
-	{
-    type: "grade",
-    tooltip: "Sample Book Two Due",
-    icon: "../icons/iconGrade.svg"
-}],
+	}],
 	"2027-02-10":[{
 		type: "class",
       title: "../templates/fash216/Title_12.html",
@@ -110,7 +105,7 @@ const events = {
 	},
 	{
     type: "grade",
-    tooltip: "Modular Dress Critique and Process Journal Due",
+    tooltip: "Sample Book Two Due",
     icon: "../icons/iconGrade.svg"
 },],
 	"2027-02-17":[{
